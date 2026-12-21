@@ -1,0 +1,24 @@
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and API keys
+.env
+
+# Uploaded and generated files
+data/uploads/*
+data/processed/*
+data/audio/*
+
+# Vector database
+chroma_db/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
